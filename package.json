@@ -1,0 +1,11 @@
+{
+    "name": "rentnerproxy-org-profile",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build:profile": "bun run scripts/build-profile-assets.ts"
+    },
+    "devDependencies": {
+        "opentype.js": "^1.3.4"
+    }
+}
