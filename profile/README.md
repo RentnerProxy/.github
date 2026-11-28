@@ -146,7 +146,7 @@
 </table>
 
 <p align="center">
-  <b>Build your own app:</b> start from <a href="https://github.com/RentnerProxy/app-template">app-template</a>,
+  <b>Build your own app:</b> start from <a href="https://github.com/RentnerProxy/app-template-ts">app-template-ts</a> (TypeScript) or <a href="https://github.com/RentnerProxy/app-template-rs">app-template-rs</a> (Rust),
   ship it through the signed <a href="https://github.com/RentnerProxy/app-catalog">app-catalog</a>.<br>
   The <a href="https://github.com/RentnerProxy/marketplace">marketplace</a> is coming soon to <a href="https://market.rentner.dev/">market.rentner.dev</a>.
 </p>
